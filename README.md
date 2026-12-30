@@ -8,9 +8,9 @@
 | --- | --- |
 | 插件名 | **Complete Delete** |
 | npm 包名 | `complete-delete` |
-| 当前分发 | 本地发布包 `complete-delete-1.1.0.tgz`（尚未上传到 npm） |
+| 当前分发 | [npm](https://www.npmjs.com/package/complete-delete) · [GitHub](https://github.com/yanhan-an9488/complete-delete-for-DSH) |
 | 开发者 | yanhan |
-| 当前版本 | 1.1.0 |
+| 当前版本 | 1.1.1 |
 | 许可证 | MIT |
 | 声明兼容 | DSH `0.2.3-alpha.4`；DSH `0.3.x`（从 `0.3.0-alpha.1` 起） |
 | 支持平台 | Windows、macOS（不支持 Android） |
@@ -35,37 +35,29 @@ DSH 自带的「归档会话」只负责把对话从默认列表中隐藏，并�
 
 在 DSH 左侧打开 **插件** 页面，点击 **添加插件** → **安装第三方插件**。
 
-### 方式 A：从本地发布包或插件目录安装
+### 从 npm 安装（推荐）
 
-把 `release/complete-delete-1.1.0.tgz`（或完整的 `complete-delete` 文件夹）复制到目标电脑，在包名输入框填写它的绝对路径，例如：
-
-```text
-D:\Downloads\complete-delete-1.1.0.tgz
-```
-
-或：
-
-```text
-C:\Users\<用户名>\...\complete-delete
-```
-
-macOS 上同样填写绝对路径，例如：
-
-```text
-/Users/<用户名>/Downloads/complete-delete-1.1.0.tgz
-```
-
-请填写完整的绝对路径。本地目录和 tarball 安装都不经过 npm registry。插件没有第三方 npm 依赖，安装时不需要执行构建脚本。安装成功后插件会自动启用；如果插件页面提示需要刷新，刷新一次即可。
-
-### 方式 B：从 npm 安装（包发布后）
-
-当 `complete-delete` 已上传到 npm 后，只需在包名输入框填写：
+在包名输入框填写：
 
 ```text
 complete-delete
 ```
 
-当前 1.1.0 版本尚未上传到 npm，因此请先使用方式 A 的本地发布包或插件目录。
+点击安装即可。插件没有第三方 npm 依赖，安装时不需要执行构建脚本。安装成功后插件会自动启用；如果插件页面提示需要刷新，刷新一次即可。
+
+### 从 GitHub 安装
+
+在包名输入框填写 Git 地址（建议带上提交号，安装固定版本）：
+
+```text
+git+https://github.com/yanhan-an9488/complete-delete-for-DSH.git#<提交号>
+```
+
+仓库地址：<https://github.com/yanhan-an9488/complete-delete-for-DSH>。仓库根目录就是插件包根目录。
+
+### 从本地 ZIP 安装
+
+从 GitHub 仓库页面选择 **Code → Download ZIP**，解压后在包名输入框填写解压出来、里面直接包含 `package.json` 的文件夹绝对路径。
 
 安装完成后，左侧任意非空白对话的「…」按钮或右键菜单中都会出现 **删除对话…**。
 
@@ -162,7 +154,7 @@ complete-delete
 - 开发者：**yanhan**
 - 插件名：**Complete Delete**
 - npm 包名：`complete-delete`
-- 版本：`1.1.0`
+- 版本：`1.1.1`
 - 许可证：MIT
 - 支持平台：Windows、macOS（不支持 Android）
 - 包内文件：`index.js`（Host）、`client.js`（界面）、`cordis.patch.yml`（插件声明）、`locale/`（多语言）、`icon.svg`（图标）、`LICENSE`、`README.md`
@@ -170,6 +162,12 @@ complete-delete
 面向维护者：Host 端提供 `POST /session-delete/delete`，唯一实现 `deleteSession` 负责校验、停止 Agent、清理与核验；Client 端只调用该本机接口。插件包没有第三方 npm 依赖；界面复用 DSH 自带的 React 运行时，不加载其他 DSH Client 组件包。跨版本兼容使用功能探测与窄范围后备，且仍然 fail closed（无法确认安全时不删除）。
 
 ## 版本记录
+
+### 1.1.1
+
+- 首次发布到 npm：<https://www.npmjs.com/package/complete-delete>
+- README 更新为 npm / GitHub / 本地 ZIP 安装方式，并补充 GitHub 仓库信息
+- 无功能变更
 
 ### 1.1.0
 
