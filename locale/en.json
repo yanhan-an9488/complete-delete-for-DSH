@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Complete Delete",
+    "description": "Developed by yanhan. Adds \"Delete conversation…\" to each conversation's \"…\" menu and right-click menu in the left sidebar. After you confirm, it permanently removes that conversation's DSH log, cached projections, and workspace, archive and pin references, and stops any work still running in it. It cannot be undone. Only the chosen conversation is removed: hidden subagent histories, shared attachment blobs, and other files are left untouched. Requires the shipped JSONL session backend. Deletion runs locally and sends nothing off this device. Turning it off removes the menu entries and leaves existing conversations untouched. Supports DSH 0.2.3-alpha.4 and 0.3.x on Windows and macOS. Android is not supported."
+  }
+}
