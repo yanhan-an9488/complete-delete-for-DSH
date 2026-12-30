@@ -1,6 +1,6 @@
 {
   "name": "complete-delete",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "yanhan",
   "license": "MIT",
   "description": "Complete Delete — permanently delete a DSH conversation from its sidebar menu, with a local, explicit confirmation.",
@@ -12,6 +12,14 @@
     "delete",
     "session"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yanhan-an9488/complete-delete-for-DSH.git"
+  },
+  "homepage": "https://github.com/yanhan-an9488/complete-delete-for-DSH#readme",
+  "bugs": {
+    "url": "https://github.com/yanhan-an9488/complete-delete-for-DSH/issues"
+  },
   "type": "module",
   "engines": {
     "dsh": ">=0.2.3-alpha.4 <0.2.4 || >=0.3.0-alpha.1 <0.4.0"
